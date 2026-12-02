@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MealPass | Lunch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">🍱 MealPass</a>
+    <p>Your Meal. Your Token. Your Time.</p>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="lunch.html">Lunch</a>
+      <a href="snacks.html">Snacks</a>
+      <a href="drinks.html">Drinks</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="page-intro"><span class="eyebrow">FRESH & FILLING</span><h1>Lunch 🍚</h1><p>Choose your portions. Your selections stay saved while you browse other categories.</p></section>
+    <section class="food-grid" id="foodGrid">
+      <article class="food-card" data-id="meals" data-name="South Indian Meals" data-price="50"><img src="images/meals.jpg" alt="South Indian Meals"><div class="food-card-body"><div class="food-title-row"><h2>South Indian Meals</h2><strong>₹50</strong></div><p>Rice, sambar and sides</p><label for="qty-meals">Quantity</label><select id="qty-meals" class="quantity"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div></article>
+      <article class="food-card" data-id="lemon" data-name="Lemon Rice" data-price="35"><img src="https://images.pexels.com/photos/4595316/pexels-photo-4595316.jpeg?auto=compress&cs=tinysrgb&w=700" alt="South Indian lemon rice"><div class="food-card-body"><div class="food-title-row"><h2>Lemon Rice</h2><strong>₹35</strong></div><p>Tangy lemon rice</p><label for="qty-lemon">Quantity</label><select id="qty-lemon" class="quantity"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div></article>
+      <article class="food-card" data-id="curd" data-name="Curd Rice" data-price="25"><img src="https://images.pexels.com/photos/35175194/pexels-photo-35175194.jpeg?auto=compress&cs=tinysrgb&w=700" alt="South Indian curd rice"><div class="food-card-body"><div class="food-title-row"><h2>Curd Rice</h2><strong>₹25</strong></div><p>Cool and comforting</p><label for="qty-curd">Quantity</label><select id="qty-curd" class="quantity"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div></article>
+      <article class="food-card" data-id="biryani" data-name="Veg Biryani" data-price="60"><img src="images/Veg.jpg" alt="Vegetable biryani"><div class="food-card-body"><div class="food-title-row"><h2>Veg Biryani</h2><strong>₹60</strong></div><p>Fragrant vegetable biryani</p><label for="qty-biryani">Quantity</label><select id="qty-biryani" class="quantity"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div></article>
+      <article class="food-card" data-id="tomato" data-name="Tomato Rice" data-price="35"><img src="images/tomato rice.jpg" alt="Tomato rice"><div class="food-card-body"><div class="food-title-row"><h2>Tomato Rice</h2><strong>₹35</strong></div><p>Spiced tomato rice</p><label for="qty-tomato">Quantity</label><select id="qty-tomato" class="quantity"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div></article>
+    </section>
+    <section class="checkout-panel">
+      <div><span class="eyebrow">ORDER SUMMARY</span><h2>Your order</h2><p id="cartCount">No items selected yet.</p></div>
+      <div class="cart-total">Total <strong id="cartTotal">₹0</strong></div>
+      <button class="primary-button" id="checkoutBtn" type="button">Proceed to Order Confirmation →</button>
+      <p class="small-note">Online payment is not processed on this website.</p>
+    </section>
+    <section class="payment-panel hidden" id="paymentPanel">
+      <span class="eyebrow">ORDER CONFIRMATION</span><h2>💳 Payment</h2>
+      <p>Online payment is not processed on this website.</p>
+      <div class="payment-amount">Amount to pay <strong id="paymentTotal">₹0</strong></div>
+      <button class="primary-button" id="payNowBtn" type="button">Confirm Order ✓</button>
+      <button class="secondary-button" id="cancelPaymentBtn" type="button">Cancel</button>
+      <p id="paymentMessage" role="status" aria-live="polite"></p>
+    </section>
+    <section class="token-panel hidden" id="tokenPanel">
+      <div class="success-mark">✓</div><span class="eyebrow">ORDER CONFIRMED</span><h2>Your MealPass token</h2>
+      <p class="token-number" id="tokenNumber"></p>
+      <div id="tokenDetails" class="token-details"></div>
+      <div id="qrCode" class="qr-code"></div>
+      <p class="small-note">Scan this QR with another phone to read the order details. If the QR app offers a text preview, open it to see the full token.</p>
+      <button class="secondary-button" id="newOrderBtn" type="button">Start a new order</button>
+    </section>
+  </main>
+  <footer>Made with ❤️ for college students · <strong>MealPass</strong></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

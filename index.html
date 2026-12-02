@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MealPass | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">🍱 MealPass</a>
+    <p>Your Meal. Your Token. Your Time.</p>
+    <nav aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="lunch.html">Lunch</a>
+      <a href="snacks.html">Snacks</a>
+      <a href="drinks.html">Drinks</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">QUICK • SIMPLE • CONVENIENT</span>
+        <h1>Your campus food,<br><span>made easy.</span></h1>
+        <p>Choose your favourite meals, snacks and drinks. Pay in demo mode and get a QR token with your order details.</p>
+        <a class="button-link" href="lunch.html">Explore Menu →</a>
+      </div>
+      <div class="hero-art" aria-label="Food illustration" role="img">🍱</div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-heading">
+        <div><span class="eyebrow">EXPLORE</span><h2>What are you craving?</h2></div>
+        <p>Pick a category to get started.</p>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="lunch.html"><span class="category-icon">🍚</span><h3>Lunch</h3><p>Everyday favourites</p><span class="card-link">View menu →</span></a>
+        <a class="category-card" href="snacks.html"><span class="category-icon">🥪</span><h3>Snacks & Tiffin</h3><p>Quick bites between classes</p><span class="card-link">View menu →</span></a>
+        <a class="category-card" href="drinks.html"><span class="category-icon">🥤</span><h3>Drinks</h3><p>Refresh and recharge</p><span class="card-link">View menu →</span></a>
+      </div>
+    </section>
+
+    <section class="steps-panel">
+      <h2>How MealPass works</h2>
+      <div class="steps-grid">
+        <div><span>01</span><h3>Choose food</h3><p>Add items from any menu page.</p></div>
+        <div><span>02</span><h3>Demo payment</h3><p>Try the project payment flow. No money is charged.</p></div>
+        <div><span>03</span><h3>Get your QR</h3><p>Scan it with another phone to read the order details.</p></div>
+      </div>
+    </section>
+
+    <section class="cart-summary">
+      <div><span class="eyebrow">YOUR CURRENT ORDER</span><h2>Order summary</h2><p id="homeCartCount">No items selected yet.</p></div>
+      <div class="cart-total">Total <strong id="homeCartTotal">₹0</strong></div>
+      <a class="button-link" href="lunch.html">Continue ordering →</a>
+    </section>
+  </main>
+
+  <footer>Made with ❤️ for college students · <strong>MealPass</strong></footer>
+  <script src="script.js"></script>
+</body>
+</html>

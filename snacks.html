@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MealPass | Snacks & Tiffin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">🍱 MealPass</a>
+    <p>Your Meal. Your Token. Your Time.</p>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="lunch.html">Lunch</a><a class="active" href="snacks.html">Snacks</a><a href="drinks.html">Drinks</a><a href="about.html">About Us</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="page-intro"><span class="eyebrow">QUICK BITES</span><h1>Snacks & Tiffin 🥪</h1><p>Small bites for a quick break between classes.</p></section>
+    <section class="food-grid">
+      <article class="food-card" data-id="veg-roll" data-name="Veg Roll" data-price="25"><img src="images/Roll.jpg" alt="Vegetable roll"><div class="food-card-body"><div class="food-title-row"><h2>Veg Roll</h2><strong>₹25</strong></div><p>Crispy roll with fresh vegetables and spices.</p><label for="qty-veg-roll">Quantity</label><select id="qty-veg-roll" class="quantity"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div></article>
+      <article class="food-card" data-id="egg-puffs" data-name="Egg Puffs" data-price="20"><img src="images/puff.jpg" alt="Egg puffs"><div class="food-card-body"><div class="food-title-row"><h2>Egg Puffs</h2><strong>₹20</strong></div><p>Flaky pastry filled with delicious egg filling.</p><label for="qty-egg-puffs">Quantity</label><select id="qty-egg-puffs" class="quantity"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div></article>
+      <article class="food-card" data-id="samosa" data-name="Samosa" data-price="15"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=700&auto=format&fit=crop&q=80" alt="Samosa snack"><div class="food-card-body"><div class="food-title-row"><h2>Samosa</h2><strong>₹15</strong></div><p>Crispy savoury snack</p><label for="qty-samosa">Quantity</label><select id="qty-samosa" class="quantity"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div></article>
+      <article class="food-card" data-id="sandwich" data-name="Veg Sandwich" data-price="40"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&auto=format&fit=crop&q=80" alt="Vegetable sandwich"><div class="food-card-body"><div class="food-title-row"><h2>Veg Sandwich</h2><strong>₹40</strong></div><p>Vegetable sandwich</p><label for="qty-sandwich">Quantity</label><select id="qty-sandwich" class="quantity"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div></article>
+      <article class="food-card" data-id="puffs" data-name="Veg Puffs" data-price="20"><img src="images/veg puff.jpg" alt="Vegetable puff pastry"><div class="food-card-body"><div class="food-title-row"><h2>Veg Puffs</h2><strong>₹20</strong></div><p>Flaky baked snack</p><label for="qty-puffs">Quantity</label><select id="qty-puffs" class="quantity"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div></article>
+      <article class="food-card" data-id="noodles" data-name="Veg Noodles" data-price="50"><img src="images/noodle.jpg" alt="Vegetable noodles"><div class="food-card-body"><div class="food-title-row"><h2>Veg Noodles</h2><strong>₹50</strong></div><p>Vegetable noodles</p><label for="qty-noodles">Quantity</label><select id="qty-noodles" class="quantity"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div></article>
+    </section>
+    <section class="checkout-panel">
+      <div><span class="eyebrow">ORDER SUMMARY</span><h2>Your order</h2><p id="cartCount">No items selected yet.</p></div><div class="cart-total">Total <strong id="cartTotal">₹0</strong></div>
+      <button class="primary-button" id="checkoutBtn" type="button">Proceed to Order Confirmation →</button><p class="small-note">Your choices are shared with the other menu pages.</p>
+    </section>
+    <section class="payment-panel hidden" id="paymentPanel"><span class="eyebrow">ORDER CONFIRMATION</span><h2>💳 Payment</h2><p>Online payment is not processed on this website.</p><div class="payment-amount">Amount to pay <strong id="paymentTotal">₹0</strong></div><button class="primary-button" id="payNowBtn" type="button">Confirm Order ✓</button><button class="secondary-button" id="cancelPaymentBtn" type="button">Cancel</button><p id="paymentMessage" role="status" aria-live="polite"></p></section>
+    <section class="token-panel hidden" id="tokenPanel"><div class="success-mark">✓</div><span class="eyebrow">ORDER CONFIRMED</span><h2>Your MealPass token</h2><p class="token-number" id="tokenNumber"></p><div id="tokenDetails" class="token-details"></div><div id="qrCode" class="qr-code"></div><p class="small-note">Scan this QR with another phone to read the order details.</p><button class="secondary-button" id="newOrderBtn" type="button">Start a new order</button></section>
+  </main>
+  <footer>Made with ❤️ for college students · <strong>MealPass</strong></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script><script src="script.js"></script>
+</body>
+</html>
